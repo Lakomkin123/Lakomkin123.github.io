@@ -33,6 +33,7 @@ h3 {
     background-color: #1b365d;
     padding: 16px;
 }
+iframe { max-width: 100%; display: block; margin: 16px auto; }
 
 .menu-links, .menu-actions {
     display: flex;
